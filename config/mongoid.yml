@@ -1,0 +1,17 @@
+development:
+  clients:
+    default:
+      uri: <%= ENV['MONGODB_URI'] %>
+  options:
+    log_level: :warn
+
+test:
+  clients:
+    default:
+      database: recipe_api_test
+      hosts:
+        - localhost:27017
+      options:
+        read:
+          mode: :primary
+        max_pool_size: 1
