@@ -30,7 +30,7 @@ A RESTful API for managing Mongolian recipes, built with Ruby on Rails 8 and Mon
 ### Installation
 
 ```bash
-git clone https://github.com/<your-username>/rails-recipe-api.git
+git clone https://github.com/Usukhbayar418/rails-recipe-api.git
 cd rails-recipe-api
 bundle install
 ```
@@ -173,6 +173,6 @@ recipe-api/
 
 ## Author
 
-**Dino** — [github.com/your-username](https://github.com/your-username)
+**Dino** — [github.com/Usukhbayar418](https://github.com/Usukhbayar418)
 
 Built as part of an 8-month learning journey to become a Junior Fullstack Engineer.
