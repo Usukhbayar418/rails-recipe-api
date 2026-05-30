@@ -1,4 +1,4 @@
-# 🍖 Rails Recipe API
+# Rails Recipe API
 
 A RESTful API for managing Mongolian recipes, built with Ruby on Rails 8 and MongoDB Atlas.
 
